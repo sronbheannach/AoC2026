@@ -1,5 +1,5 @@
 {
-  "originHash" : "96d94c7a99b2b4ae957ed619153f438912635a40e48833a7b1e87fd7de622fd1",
+  "originHash" : "60bbf40d4c207453355302721b5bfeaa52cb4f2593078f7f32f553e3e2b8edad",
   "pins" : [
     {
       "identity" : "aoclib",
@@ -7,7 +7,7 @@
       "location" : "git@github.com:sronbheannach/AoCLib.git",
       "state" : {
         "branch" : "main",
-        "revision" : "1e614d08f45edf914aa9b7dbc77c2e2363ea7c28"
+        "revision" : "1f66cd602350281b223c04f786ad1d9e17a2c6f4"
       }
     },
     {
