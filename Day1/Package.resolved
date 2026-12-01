@@ -1,0 +1,42 @@
+{
+  "originHash" : "96d94c7a99b2b4ae957ed619153f438912635a40e48833a7b1e87fd7de622fd1",
+  "pins" : [
+    {
+      "identity" : "aoclib",
+      "kind" : "remoteSourceControl",
+      "location" : "git@github.com:sronbheannach/AoCLib.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "1e614d08f45edf914aa9b7dbc77c2e2363ea7c28"
+      }
+    },
+    {
+      "identity" : "rynoutils",
+      "kind" : "remoteSourceControl",
+      "location" : "git@github.com:sronbheannach/RyNoUtils.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "2c137d3cdceff316ba898eceb454b631964da0ec"
+      }
+    },
+    {
+      "identity" : "swift-argument-parser",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-argument-parser.git",
+      "state" : {
+        "revision" : "6a52f3251125d74daf04fcbd5e6f08a75d074382",
+        "version" : "1.8.2"
+      }
+    },
+    {
+      "identity" : "swift-syntax",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-syntax.git",
+      "state" : {
+        "revision" : "4799286537280063c85a32f09884cfbca301b1a1",
+        "version" : "602.0.0"
+      }
+    }
+  ],
+  "version" : 3
+}
